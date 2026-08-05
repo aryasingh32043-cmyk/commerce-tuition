@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Commerce Tuition | Sector 142, Noida</title>
+<meta name="description" content="Commerce Tuition in Sector 142, Noida for Class 11, 12, B.Com, BBA and MBA.">
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#eef5ff;color:#222}
+header{background:#0a56c5;color:#fff;text-align:center;padding:50px 20px}
+section{max-width:900px;margin:auto;padding:20px}
+.card{background:#fff;padding:20px;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,.1);margin:20px 0}
+input,select,textarea{width:100%;padding:12px;margin:8px 0 16px;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}
+button{background:#0a56c5;color:#fff;border:none;padding:14px 20px;border-radius:8px;font-size:16px;cursor:pointer}
+button:hover{background:#0847a8}
+.success{display:none;background:#d4edda;color:#155724;padding:12px;border-radius:8px;margin-top:15px}
+.float{position:fixed;right:20px;bottom:20px;background:#25D366;color:#fff;padding:15px 18px;border-radius:30px;text-decoration:none}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Commerce Tuition</h1>
+<p><b>Best Commerce Tuition in Sector 142, Noida</b></p>
+<p>Admissions Open | Class 11 • 12 • B.Com • BBA • MBA</p>
+</header>
+
+<section>
+<div class="card">
+<h2>Subjects Offered</h2>
+<ul>
+<li>Accountancy</li>
+<li>Economics</li>
+<li>Business Studies</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Student Inquiry</h2>
+<form id="enquiryForm">
+<label>Full Name</label>
+<input type="text" name="name" required>
+
+<label>Mobile Number</label>
+<input type="tel" name="phone" required>
+
+<label>Location</label>
+<input type="text" name="location" required>
+
+<label>Class</label>
+<select name="class" required>
+<option value="">Select</option>
+<option>Class 11</option>
+<option>Class 12</option>
+<option>B.Com</option>
+<option>BBA</option>
+<option>MBA</option>
+</select>
+
+<label>Subject</label>
+<select name="subject" required>
+<option value="">Select</option>
+<option>Accountancy</option>
+<option>Economics</option>
+<option>Business Studies</option>
+</select>
+
+<label>Message (Optional)</label>
+<textarea name="message"></textarea>
+
+<button type="submit">Submit Inquiry</button>
+<div class="success" id="successMsg">
+✅ Inquiry captured successfully.<br><br>
+<b>To save inquiries automatically to Google Sheets, replace the JavaScript placeholder with your Google Apps Script Web App URL after deployment.</b>
+</div>
+</form>
+</div>
+
+<div class="card">
+<h3>Contact</h3>
+<p>📞 <a href="tel:9555383734">9555383734</a></p>
+<p>📍 Sector 142, Noida</p>
+</div>
+</section>
+
+<a class="float" href="https://wa.me/919555383734?text=Hi%20I%20am%20interested%20in%20Commerce%20Tuition%20in%20Sector%20142%2C%20Noida.%20Please%20share%20details%20about%20classes%2C%20fees%20and%20timings.">WhatsApp</a>
+
+<script>
+document.getElementById('enquiryForm').addEventListener('submit',function(e){
+e.preventDefault();
+
+/* Replace YOUR_WEB_APP_URL with your Google Apps Script Web App URL
+fetch("YOUR_WEB_APP_URL",{
+method:"POST",
+mode:"no-cors",
+body:new FormData(this)
+});
+*/
+
+document.getElementById("successMsg").style.display="block";
+this.reset();
+});
+</script>
+
+</body>
+</html>
